@@ -26,5 +26,7 @@ link_file "$DOTFILES/ghostty/themes" \
 link_file "$DOTFILES/zsh/.zshrc" \
     "$HOME/.zshrc"
 
+link_file "$DOTFILES/nvim" \
+    "$HOME/.config/nvim"
 
 echo "Dotfiles installed!"

@@ -14,4 +14,5 @@ My personal Ubuntu development environment.
 
 - ghostty/: Terminal configuration
 - zsh/: Shell configuration
+- nvim/: Neovim (LazyVim) with VSCode keybindings
 - git/: Git configuration
