@@ -1,12 +1,14 @@
 return {
   "yetone/avante.nvim",
   event = "VeryLazy",
-  version = false, -- set this to "*" if you want to use release version
+  version = false,
+  -- ponytail: last commit supporting nvim 0.11 (76cda3f bumped to 0.12); drop this pin after upgrading nvim
+  commit = "7f90a3390e0342957ac0b36414e06c2acf1f60b3",
   opts = {
     provider = "claude", -- or "openai", "azure", etc.
     input = { provider = "snacks" },
   },
-  build = "make",
+  build = "bash ./build.sh",
   dependencies = {
     "nvim-treesitter/nvim-treesitter",
     "nvim-lua/plenary.nvim",
