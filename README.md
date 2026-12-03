@@ -25,6 +25,10 @@ _/\ __)/_)
 \/-____\/
 ```
 
+The wallpaper (`wallpapers/moon.png`):
+
+![Starry night wallpaper with a crescent moon, in tokyonight moon colors](wallpapers/moon.png)
+
 ## Structure
 
 - `ghostty/`: terminal config and themes (`T3 Dark`, `T3 LazyVim`)
