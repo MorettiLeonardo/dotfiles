@@ -10,6 +10,18 @@ My personal Ubuntu development environment.
 - Editor: Neovim (LazyVim) with VS Code keybindings
 - System info: fastfetch with the Tux logo, colored to match the theme. Shows only OS, kernel, DE, shell, terminal, CPU and memory (no username, hostname, IP or hardware model), so it's safe to screenshot
 
+The fastfetch logo is fastfetch's built-in `linux_small` Tux, with a blue outline, white belly and yellow feet:
+
+```
+    ___
+   (.. \
+   (<> |
+  //  \ \
+ ( |  | /|
+_/\ __)/_)
+\/-____\/
+```
+
 ## Structure
 
 - `ghostty/`: terminal config and themes (`T3 Dark`, `T3 LazyVim`)
