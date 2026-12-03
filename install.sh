@@ -46,8 +46,9 @@ gsettings set org.gnome.desktop.interface accent-color blue
 gsettings set org.gnome.desktop.interface gtk-theme Yaru-blue-dark
 gsettings set org.gnome.desktop.interface icon-theme Yaru-blue-dark
 
-# Wallpaper (GNOME), light and dark mode
+# Wallpaper (GNOME): desktop light/dark mode + lock screen
 gsettings set org.gnome.desktop.background picture-uri "file://$DOTFILES/wallpapers/moon.png"
 gsettings set org.gnome.desktop.background picture-uri-dark "file://$DOTFILES/wallpapers/moon.png"
+gsettings set org.gnome.desktop.screensaver picture-uri "file://$DOTFILES/wallpapers/moon.png"
 
 echo "Dotfiles installed!"

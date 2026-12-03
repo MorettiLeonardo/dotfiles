@@ -10,7 +10,7 @@ My personal Ubuntu development environment.
 - Editor: Neovim (LazyVim) with VS Code keybindings
 - Lazygit, Lazydocker, tmux and fzf: tokyonight moon colors (fzf on Ctrl+R / Ctrl+T / Alt+C, tmux with a 24h clock and no hostname)
 - GNOME: Yaru blue dark with the blue accent color
-- Wallpaper: `moon.png`, a starry night with a crescent moon in the tokyonight moon colors
+- Wallpaper: `moon.png`, a starry night with a crescent moon in the tokyonight moon colors, on the desktop and lock screen
 - System info: fastfetch with the Tux logo, colored to match the theme. Shows only OS, kernel, DE, shell, terminal, CPU and memory (no username, hostname, IP or hardware model), so it's safe to screenshot
 
 The fastfetch logo is fastfetch's built-in `linux_small` Tux, with a blue outline, white belly and yellow feet:
