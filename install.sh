@@ -29,4 +29,7 @@ link_file "$DOTFILES/zsh/.zshrc" \
 link_file "$DOTFILES/nvim" \
     "$HOME/.config/nvim"
 
+link_file "$DOTFILES/fastfetch" \
+    "$HOME/.config/fastfetch"
+
 echo "Dotfiles installed!"

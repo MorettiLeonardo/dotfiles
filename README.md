@@ -8,12 +8,14 @@ My personal Ubuntu development environment.
 - Font: JetBrainsMono Nerd Font
 - Shell: Zsh with Oh My Zsh (`dracula` theme) and Zinit (syntax highlighting, autosuggestions, completions)
 - Editor: Neovim (LazyVim) with VS Code keybindings
+- System info: fastfetch with the Tux logo, colored to match the theme. Shows only OS, kernel, DE, shell, terminal, CPU and memory (no username, hostname, IP or hardware model), so it's safe to screenshot
 
 ## Structure
 
 - `ghostty/`: terminal config and themes (`T3 Dark`, `T3 LazyVim`)
 - `zsh/`: `.zshrc`
 - `nvim/`: Neovim (LazyVim) config
+- `fastfetch/`: fastfetch config (runs on every new terminal from `.zshrc`)
 
 ## Install
 
