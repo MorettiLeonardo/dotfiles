@@ -128,6 +128,14 @@ zinit light-mode for \
 zinit light zdharma/fast-syntax-highlighting
 zinit light zsh-users/zsh-autosuggestions
 zinit light zsh-users/zsh-completions
+
+# fzf: Ctrl+R history, Ctrl+T files, Alt+C cd. Colors: tokyonight moon (tokyonight.nvim/extras/fzf),
+# with bg/gutter = -1 so it uses the Ghostty background
+source <(fzf --zsh)
+export FZF_DEFAULT_OPTS="--highlight-line --info=inline-right --ansi --layout=reverse --border=none \
+  --color=bg+:#2d3f76,bg:-1,gutter:-1,border:#589ed7,fg:#c8d3f5,header:#ff966c \
+  --color=hl+:#65bcff,hl:#65bcff,info:#545c7e,marker:#ff007c,pointer:#ff007c \
+  --color=prompt:#65bcff,query:#c8d3f5:regular,scrollbar:#589ed7,separator:#ff966c,spinner:#ff007c"
 export PATH="$PATH:$HOME/.dotnet/tools"
 
 # Created by `pipx` on 2026-07-13 20:46:29
