@@ -1,8 +1,8 @@
 # =========================
-# Omarchy style · T3 Dark
+# Omarchy style · T3 LazyVim
 # =========================
 
-theme = T3 Dark
+theme = T3 LazyVim
 window-theme = ghostty
 gtk-toolbar-style = flat
 gtk-titlebar = false
@@ -20,7 +20,7 @@ window-padding-y = 14
 window-padding-balance = true
 
 maximize = true
-# ponytail: maximize é ignorado no GNOME/Wayland em alguns casos; tamanho gigante em células é clampado à tela
+# ponytail: maximize is sometimes ignored on GNOME/Wayland; an oversized cell count gets clamped to the screen
 window-width = 1000
 window-height = 1000
 

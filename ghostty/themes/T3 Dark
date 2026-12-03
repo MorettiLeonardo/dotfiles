@@ -1,5 +1,5 @@
-# Tirado do T3 Code (tema dark): fundo neutral-950, texto neutral-100, cursor/seleção azul.
-# ANSI: paleta dark do VS Code, a mesma que o T3 usa de fallback.
+# Taken from T3 Code (dark theme): neutral-950 background, neutral-100 text, blue cursor/selection.
+# ANSI: VS Code dark palette, the same one T3 uses as a fallback.
 background = #0a0a0a
 foreground = #f5f5f5
 cursor-color = #b4cbff

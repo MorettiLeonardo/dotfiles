@@ -11,7 +11,7 @@ local nv = { "n", "v" }
 vim.o.mouse = "a"
 
 -- ========================
--- 🚫 DESATIVAR HJKL
+-- 🚫 DISABLE HJKL
 -- ========================
 map("n", "h", "<Nop>")
 map("n", "j", "<Nop>")
@@ -19,24 +19,24 @@ map("n", "k", "<Nop>")
 map("n", "l", "<Nop>")
 
 -- ========================
--- ⌨️ NAVEGAÇÃO
+-- ⌨️ NAVIGATION
 -- ========================
 map("i", "<C-h>", "<Left>")
 map("i", "<C-l>", "<Right>")
 map("i", "<C-j>", "<Down>")
 map("i", "<C-k>", "<Up>")
 
--- Palavras (no insert o Ctrl+setas já anda por palavra nativamente)
+-- Words (in insert mode Ctrl+arrows already move by word natively)
 map("n", "<C-Left>", "b", { desc = "Previous word" })
 map("n", "<C-Right>", "w", { desc = "Next word" })
 
--- Blocos
+-- Blocks
 map("n", "<C-Up>", "{", { desc = "Previous block" })
 map("n", "<C-Down>", "}", { desc = "Next block" })
 map("i", "<C-Up>", "<C-o>{")
 map("i", "<C-Down>", "<C-o>}")
 
--- Ctrl+Backspace / Ctrl+Delete apagam palavra
+-- Ctrl+Backspace / Ctrl+Delete delete a word
 map("i", "<C-BS>", "<C-w>")
 map("i", "<C-Del>", "<C-o>dw")
 
@@ -72,14 +72,14 @@ map(ni, "<C-a>", "<Esc>ggVG", { desc = "Select all" })
 map("n", "<C-l>", "V", { desc = "Select line" })
 map("v", "<C-l>", "j", { desc = "Expand line selection" })
 
--- Tab / Shift+Tab indentam a seleção
+-- Tab / Shift+Tab indent the selection
 map("v", "<Tab>", ">gv")
 map("v", "<S-Tab>", "<gv")
 map("n", "<C-]>", ">>", { desc = "Indent line" })
 map("v", "<C-]>", ">gv")
 
 -- ========================
--- 🪟 JANELAS / EDITOR GROUPS
+-- 🪟 WINDOWS / EDITOR GROUPS
 -- ========================
 map("n", "<A-Left>", "<C-w>h", { desc = "Left window" })
 map("n", "<A-Right>", "<C-w>l", { desc = "Right window" })
@@ -88,14 +88,14 @@ map("n", "<C-1>", "<cmd>1wincmd w<cr>", { desc = "Focus editor group 1" })
 map("n", "<C-2>", "<cmd>2wincmd w<cr>", { desc = "Focus editor group 2" })
 map("n", "<C-3>", "<cmd>3wincmd w<cr>", { desc = "Focus editor group 3" })
 
--- Resize (Alt+Shift+setas)
+-- Resize (Alt+Shift+arrows)
 map("n", "<A-S-Left>", "<cmd>vertical resize -3<cr>", { desc = "Resize left" })
 map("n", "<A-S-Right>", "<cmd>vertical resize +3<cr>", { desc = "Resize right" })
 map("n", "<A-S-Up>", "<cmd>resize -2<cr>", { desc = "Resize up" })
 map("n", "<A-S-Down>", "<cmd>resize +2<cr>", { desc = "Resize down" })
 
 -- ========================
--- 🔀 MOVER / COPIAR / APAGAR LINHA
+-- 🔀 MOVE / COPY / DELETE LINE
 -- ========================
 map("n", "<A-Up>", "<cmd>m .-2<cr>==", { desc = "Move line up" })
 map("n", "<A-Down>", "<cmd>m .+1<cr>==", { desc = "Move line down" })
@@ -104,7 +104,7 @@ map("i", "<A-Down>", "<Esc><cmd>m .+1<cr>==gi")
 map("v", "<A-Up>", ":m '<-2<cr>gv=gv")
 map("v", "<A-Down>", ":m '>+1<cr>gv=gv")
 
--- Copy line up/down (Alt+Shift está no resize, então Ctrl+Shift)
+-- Copy line up/down (Alt+Shift is taken by resize, so Ctrl+Shift)
 map("n", "<C-S-Up>", "<cmd>copy .-1<cr>", { desc = "Copy line up" })
 map("n", "<C-S-Down>", "<cmd>copy .<cr>", { desc = "Copy line down" })
 map("i", "<C-S-Up>", "<cmd>copy .-1<cr>")
@@ -135,7 +135,7 @@ map(ni, "<C-n>", "<cmd>enew<cr>", { desc = "New file" })
 map("n", "<C-S-t>", "<cmd>e #<cr>", { desc = "Reopen closed editor" })
 
 -- ========================
--- 🧹 FECHAR BUFFER
+-- 🧹 CLOSE BUFFER
 -- ========================
 _G.close_buffer = function()
   local valid_buffers = 0
@@ -169,7 +169,7 @@ _G.close_buffer = function()
 end
 
 map("n", "<leader>bd", close_buffer, { desc = "Kill buffer" })
--- Ctrl+W fecha o buffer (substitui o prefixo de janelas <C-w>)
+-- Ctrl+W closes the buffer (replaces the <C-w> window prefix)
 map("n", "<C-w>", close_buffer, { desc = "Close buffer" })
 map("i", "<C-w>", "<Esc><cmd>lua close_buffer()<cr>")
 map("n", "<C-k>w", function()
@@ -215,7 +215,7 @@ map("n", "<C-k>z", function() Snacks.zen() end, { desc = "Zen mode" })
 map(ni, "<A-z>", "<cmd>set wrap!<cr>", { desc = "Toggle word wrap" })
 
 -- ========================
--- 💬 COMMENT (ctrl+/ ; alguns terminais mandam ctrl+_)
+-- 💬 COMMENT (ctrl+/ ; some terminals send ctrl+_)
 -- ========================
 map("n", "<C-/>", "gcc", { remap = true, desc = "Toggle comment" })
 map("n", "<C-_>", "gcc", { remap = true, desc = "Toggle comment" })
