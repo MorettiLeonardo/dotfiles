@@ -1,10 +1,10 @@
-// Pixel night: dark sky, dim white stars, a rare shooting star.
+// Pixel night: dark sky, dim white stars, a shooting star every second.
 // Same scene as the T3 Code "LazyVim" theme. Only pixels close to the theme background are painted,
 // so text and selections stay untouched.
 const vec3 BG = vec3(0.133, 0.141, 0.212);   // #222436, background of "T3 LazyVim"
 const float PX = 3.0;                         // knob: screen pixels per art pixel
 const float STAR_BRIGHT = 0.4, STAR_DIM = 0.18; // knob: star opacity
-const float METEOR_PERIOD = 40.0;             // knob: seconds between the two-meteor cycle
+const float METEOR_PERIOD = 1.0;              // knob: seconds between shooting stars (keep >= 0.7, the streak duration)
 
 float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 
@@ -27,10 +27,10 @@ vec3 scene(vec2 p, vec2 res, float y01) {
     float s = hash(p);
     if (s > 0.9965) col = mix(col, vec3(1.0), s > 0.9985 ? STAR_BRIGHT : STAR_DIM);
 
-    // shooting stars: two per cycle, at different spots
-    float t = mod(iTime, METEOR_PERIOD);
-    float m = meteor(p, vec2(res.x * 0.18, res.y * 0.97), vec2(140.0, -70.0), 8.8, 0.8, t)
-            + meteor(p, vec2(res.x * 0.52, res.y * 0.99), vec2(113.0, -57.0), 30.4, 0.6, t);
+    // shooting stars: one per period, each at a random spot near the top
+    float slot = floor(iTime / METEOR_PERIOD);
+    vec2 start = res * vec2(mix(0.05, 0.75, hash(vec2(slot, 1.0))), mix(0.75, 0.99, hash(vec2(slot, 2.0))));
+    float m = meteor(p, start, vec2(140.0, -70.0), 0.0, 0.7, mod(iTime, METEOR_PERIOD));
     return mix(col, vec3(1.0), clamp(m, 0.0, 1.0));
 }
 
