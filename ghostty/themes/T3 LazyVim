@@ -1,9 +1,9 @@
-# T3 Dark base (neutral-950 background, T3 blue cursor) + tokyonight moon ANSI palette,
+# tokyonight moon background, T3 blue cursor + tokyonight moon ANSI palette,
 # LazyVim's default colorscheme. Source: tokyonight.nvim/extras/ghostty/tokyonight_moon
-background = #0a0a0a
+background = #222436
 foreground = #c8d3f5
 cursor-color = #b4cbff
-cursor-text = #0a0a0a
+cursor-text = #222436
 selection-background = #2d3f76
 selection-foreground = #c8d3f5
 palette = 0=#1b1d2b
