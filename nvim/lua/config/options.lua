@@ -5,3 +5,6 @@
 -- VSCode-style selection: Shift+arrows/Home/End select, plain arrows stop selecting
 vim.opt.keymodel = "startsel,stopsel"
 vim.opt.selection = "exclusive"
+
+-- Copilot as VSCode-style ghost text (Tab accepts), not inside the completion menu
+vim.g.ai_cmp = false

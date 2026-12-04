@@ -4,7 +4,8 @@ My personal Ubuntu development environment.
 
 ## Setup
 
-- Terminal: Ghostty, `T3 LazyVim` theme (T3 Code dark base + LazyVim's tokyonight moon palette)
+- Terminal: Ghostty, `T3 LazyVim` theme (T3 Code dark base + LazyVim's tokyonight moon palette), with an animated pixel night sky shader behind the text: dark sky, dim stars and a rare shooting star
+- T3 Code: `LazyVim (Tokyo Night Moon)` custom theme, with a dark night sky, dim stars, a rare shooting star and a pixel city skyline scrolling along the bottom
 - Font: JetBrainsMono Nerd Font
 - Shell: Zsh with Oh My Zsh (`dracula` theme) and Zinit (syntax highlighting, autosuggestions, completions)
 - Editor: Neovim (LazyVim) with VS Code keybindings
@@ -31,7 +32,8 @@ The wallpaper (`wallpapers/moon.png`):
 
 ## Structure
 
-- `ghostty/`: terminal config and themes (`T3 Dark`, `T3 LazyVim`)
+- `ghostty/`: terminal config, themes (`T3 Dark`, `T3 LazyVim`) and `shaders/night-sky.glsl` (the animated background; its knobs are at the top of the file)
+- `t3/themes/`: T3 Code custom theme (colors plus the CSS for the animated background)
 - `zsh/`: `.zshrc`
 - `nvim/`: Neovim (LazyVim) config
 - `lazygit/`, `lazydocker/`: TUI color themes

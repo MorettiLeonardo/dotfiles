@@ -23,6 +23,14 @@ link_file "$DOTFILES/ghostty/config" \
 link_file "$DOTFILES/ghostty/themes" \
     "$HOME/.config/ghostty/themes"
 
+# the config loads shaders/night-sky.glsl relative to ~/.config/ghostty
+link_file "$DOTFILES/ghostty/shaders" \
+    "$HOME/.config/ghostty/shaders"
+
+# T3 Code custom theme (pick "LazyVim (Tokyo Night Moon)" in T3's theme settings)
+link_file "$DOTFILES/t3/themes/lazyvim.json" \
+    "$HOME/.t3/userdata/themes/lazyvim.json"
+
 link_file "$DOTFILES/zsh/.zshrc" \
     "$HOME/.zshrc"
 
