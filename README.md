@@ -30,15 +30,26 @@ The wallpaper (`wallpapers/moon.png`):
 
 ![Starry night wallpaper with a crescent moon, in tokyonight moon colors](wallpapers/moon.png)
 
+## Screenshots
+
+Ghostty, with the night sky shader behind the text (the moon is the wallpaper, showing through the window):
+
+![Ghostty running fastfetch over a dark pixel night sky with dim stars](screenshots/ghostty.png)
+
+T3 Code with the `LazyVim (Tokyo Night Moon)` theme: night sky, stars and the pixel city along the bottom:
+
+![T3 Code with a dark starry sky and a pixel city skyline along the bottom](screenshots/t3-code.png)
+
 ## Structure
 
 - `ghostty/`: terminal config, themes (`T3 Dark`, `T3 LazyVim`) and `shaders/night-sky.glsl` (the animated background; its knobs are at the top of the file)
-- `t3/themes/`: T3 Code custom theme (colors plus the CSS for the animated background)
+- `t3/themes/`: T3 Code custom theme (colors plus the CSS for the animated background). `install.sh` copies it instead of linking it, because T3 doesn't load a symlinked theme; re-run it after editing the theme here
 - `zsh/`: `.zshrc`
 - `nvim/`: Neovim (LazyVim) config
 - `lazygit/`, `lazydocker/`: TUI color themes
 - `tmux/`: `tmux.conf` with the tokyonight status bar
 - `wallpapers/`: desktop wallpaper (set by `install.sh`)
+- `screenshots/`: the images in this README
 - `fastfetch/`: fastfetch config (runs on every new terminal from `.zshrc`)
 
 ## Install

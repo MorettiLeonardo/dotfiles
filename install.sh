@@ -27,9 +27,11 @@ link_file "$DOTFILES/ghostty/themes" \
 link_file "$DOTFILES/ghostty/shaders" \
     "$HOME/.config/ghostty/shaders"
 
-# T3 Code custom theme (pick "LazyVim (Tokyo Night Moon)" in T3's theme settings)
-link_file "$DOTFILES/t3/themes/lazyvim.json" \
-    "$HOME/.t3/userdata/themes/lazyvim.json"
+# T3 Code custom theme (pick "LazyVim (Tokyo Night Moon)" in T3's theme settings).
+# Copied, not linked: T3 does not load a symlinked theme. Re-run after editing it here.
+mkdir -p "$HOME/.t3/userdata/themes"
+cp --remove-destination "$DOTFILES/t3/themes/lazyvim.json" "$HOME/.t3/userdata/themes/lazyvim.json"
+echo "Copied: $HOME/.t3/userdata/themes/lazyvim.json"
 
 link_file "$DOTFILES/zsh/.zshrc" \
     "$HOME/.zshrc"
